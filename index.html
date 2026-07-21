@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedPOS — Pharmacy Billing &amp; Inventory Software for Pakistan</title>
+  <meta name="description" content="MedPOS is offline pharmacy management software for Pakistan. Fast billing, inventory with expiry alerts, customer udhaar ledger, supplier purchases, staff attendance and daily reports — all on your own computer. Request a free demo." />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%232563EB'/%3E%3Cpath d='M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z' fill='white'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="MedPOS home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="30" height="30"><circle cx="16" cy="16" r="15" fill="#2563EB"/><path d="M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z" fill="#fff"/></svg>
+        </span>
+        <span class="brand-name">MedPOS</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#why">Why MedPOS</a>
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="#demo" class="btn btn-primary btn-sm nav-cta">Request Free Demo</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <span id="top"></span>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Made for pharmacies in Pakistan</span>
+        <h1>Run your whole pharmacy from one simple screen.</h1>
+        <p class="lead">
+          MedPOS handles billing, inventory, expiry alerts, customer <em>udhaar</em>,
+          supplier purchases and daily profit reports — all on your own computer,
+          working perfectly even when the internet is down.
+        </p>
+        <div class="hero-cta">
+          <a href="#demo" class="btn btn-primary btn-lg">Request a Free Demo</a>
+          <a href="#features" class="btn btn-ghost btn-lg">See what's inside</a>
+        </div>
+        <ul class="hero-points">
+          <li>Works 100% offline</li>
+          <li>Your data stays on your PC</li>
+          <li>Automatic daily backups</li>
+        </ul>
+      </div>
+
+      <!-- Product mockup (CSS/HTML illustration of the POS screen) -->
+      <div class="hero-visual" aria-hidden="true">
+        <div class="app-window">
+          <div class="app-bar">
+            <span class="dot red"></span><span class="dot amber"></span><span class="dot green"></span>
+            <span class="app-title">MedPOS — Point of Sale</span>
+          </div>
+          <div class="app-body">
+            <aside class="app-side">
+              <span class="side-logo"><svg viewBox="0 0 32 32" width="18" height="18"><circle cx="16" cy="16" r="15" fill="#2563EB"/><path d="M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z" fill="#fff"/></svg> MedPOS</span>
+              <span class="side-item active">Point of Sale</span>
+              <span class="side-item">Medicines</span>
+              <span class="side-item">Stock</span>
+              <span class="side-item">Purchases</span>
+              <span class="side-item">Ledger</span>
+              <span class="side-item">Reports</span>
+            </aside>
+            <div class="app-main">
+              <div class="app-search">Search medicine… <span class="kbd">F3</span></div>
+              <div class="app-line"><span>Panadol Extra 10s</span><span>Rs 45</span></div>
+              <div class="app-line"><span>Augmentin 625mg</span><span>Rs 480</span></div>
+              <div class="app-line"><span>Brufen 400mg 10s</span><span>Rs 60</span></div>
+              <div class="app-line muted"><span>Ventolin Inhaler</span><span>Rs 520</span></div>
+              <div class="app-total">
+                <span>Total</span><strong>Rs 1,105</strong>
+              </div>
+              <div class="app-actions">
+                <span class="app-btn">Charge &amp; Print</span>
+                <span class="app-btn ghost">Hold</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="float-card float-1">
+          <span class="fc-icon green">✓</span>
+          <div><b>Sale saved</b><small>Invoice #10428 printed</small></div>
+        </div>
+        <div class="float-card float-2">
+          <span class="fc-icon amber">!</span>
+          <div><b>3 items expiring</b><small>within 30 days</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRUST STRIP ===== -->
+  <section class="strip">
+    <div class="container strip-inner">
+      <div class="strip-item"><b>Offline-first</b><span>No internet required</span></div>
+      <div class="strip-item"><b>One-time setup</b><span>Installs in minutes</span></div>
+      <div class="strip-item"><b>Urdu-friendly</b><span>Simple for any staff</span></div>
+      <div class="strip-item"><b>Your data, your PC</b><span>Nothing on the cloud</span></div>
+    </div>
+  </section>
+
+  <!-- ===== PROBLEM ===== -->
+  <section class="section problem">
+    <div class="container narrow center">
+      <span class="kicker">Sound familiar?</span>
+      <h2>Registers, calculators and guesswork are costing you money.</h2>
+      <div class="problem-grid">
+        <div class="problem-card">
+          <h3>Stock you can't trust</h3>
+          <p>You don't know what's really on the shelf until it's expired or out of stock at the counter.</p>
+        </div>
+        <div class="problem-card">
+          <h3>Udhaar you forget</h3>
+          <p>Customer credit written in a register — some of it never comes back because nobody remembers.</p>
+        </div>
+        <div class="problem-card">
+          <h3>No real profit picture</h3>
+          <p>At month-end you're guessing whether you actually made money, and where it went.</p>
+        </div>
+        <div class="problem-card">
+          <h3>Old, clunky software</h3>
+          <p>Programs like Abuzar feel dated, crash, and lock your data away where you can't back it up.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-head center">
+        <span class="kicker">Everything in one place</span>
+        <h2>One app for the entire pharmacy</h2>
+        <p class="section-sub">Every part of running the shop — counter to accounts to staff — built into a single, easy program.</p>
+      </div>
+      <div class="feature-grid">
+
+        <article class="feature">
+          <span class="feat-ico">🧾</span>
+          <h3>Fast Point of Sale</h3>
+          <p>Search, scan and bill in seconds. Print a clean receipt every time — even during load-shedding.</p>
+        </article>
+
+        <article class="feature">
+          <span class="feat-ico">💊</span>
+          <h3>Medicine &amp; Inventory</h3>
+          <p>Track every medicine, batch and shelf. Know your quantity on hand at a glance.</p>
+        </article>
+
+        <article class="feature">
+          <span class="feat-ico">⏰</span>
+          <h3>Expiry &amp; Low-stock Alerts</h3>
+          <p>Get warned before medicines expire or run out, so you sell in time and never miss a refill.</p>
+        </article>
+
+        <article class="feature">
+          <span class="feat-ico">🚚</span>
+          <h3>Purchases &amp; Suppliers</h3>
+          <p>Record supplier bills, add stock, and keep supplier balances straight without a separate register.</p>
+        </article>
+
+        <article class="feature">
+          <span class="feat-ico">📒</span>
+          <h3>Customer Udhaar Ledger</h3>
+          <p>Every credit sale and payment tracked per customer. See exactly who owes what, any day.</p>
+        </article>
+
+        <article class="feature">
+          <span class="feat-ico">📦</span>
+          <h3>Sales Orders</h3>
+          <p>Take advance orders for items you don't have yet and fulfil them when stock arrives.</p>
+        </article>
+
+        <article class="feature">
+          <span class="feat-ico">💰</span>
+          <h3>Expenses &amp; Day Close</h3>
+          <p>Log daily expenses and close the day with a clear cash summary that actually adds up.</p>
+        </article>
+
+        <article class="feature">
+          <span class="feat-ico">🕐</span>
+          <h3>Staff Attendance &amp; HR</h3>
+          <p>Mark worker attendance and keep basic staff records right inside the same system.</p>
+        </article>
+
+        <article class="feature">
+          <span class="feat-ico">📊</span>
+          <h3>Reports &amp; Profit</h3>
+          <p>Daily and monthly sales, top medicines and real profit — clear numbers, no calculator needed.</p>
+        </article>
+
+        <article class="feature">
+          <span class="feat-ico">👥</span>
+          <h3>Users &amp; Activity Log</h3>
+          <p>Give staff their own logins and see a full history of who did what — nothing happens in the dark.</p>
+        </article>
+
+        <article class="feature">
+          <span class="feat-ico">🛡️</span>
+          <h3>Automatic Backups</h3>
+          <p>Your records are backed up every day automatically, so a broken PC never means lost data.</p>
+        </article>
+
+        <article class="feature">
+          <span class="feat-ico">📈</span>
+          <h3>Owner Dashboard</h3>
+          <p>Open the app and instantly see today's sales, cash and stock health on one dashboard.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY / OFFLINE HIGHLIGHT ===== -->
+  <section class="section why" id="why">
+    <div class="container why-grid">
+      <div class="why-copy">
+        <span class="kicker light">Why pharmacy owners choose MedPOS</span>
+        <h2>Built for how pharmacies in Pakistan actually work.</h2>
+        <ul class="why-list">
+          <li>
+            <b>No internet? No problem.</b>
+            MedPOS runs fully offline on your computer. Bill customers during load-shedding, outages or slow connections — it never stops.
+          </li>
+          <li>
+            <b>Your data belongs to you.</b>
+            Sales, customers and stock live on your own PC, not on someone's cloud. Private, and always in your control.
+          </li>
+          <li>
+            <b>Simple enough for any counter staff.</b>
+            Clean screens and shortcuts mean a new worker can bill confidently on day one.
+          </li>
+          <li>
+            <b>One system, no monthly surprises.</b>
+            Replace the register, the calculator and the old software with a single tool made for your shop.
+          </li>
+        </ul>
+        <a href="#demo" class="btn btn-primary btn-lg">Book my free demo</a>
+      </div>
+      <div class="why-visual" aria-hidden="true">
+        <div class="stat-card">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Works offline</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">Daily</span>
+          <span class="stat-label">Automatic backups</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">1 app</span>
+          <span class="stat-label">Billing to accounts to staff</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">Rs 0</span>
+          <span class="stat-label">To see a full demo</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="section" id="how">
+    <div class="container">
+      <div class="section-head center">
+        <span class="kicker">Getting started is easy</span>
+        <h2>From register to running in three steps</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="step-num">1</span>
+          <h3>Request a demo</h3>
+          <p>Fill the short form below. We'll call you and show MedPOS running on a real pharmacy setup.</p>
+        </div>
+        <div class="step-line" aria-hidden="true"></div>
+        <div class="step">
+          <span class="step-num">2</span>
+          <h3>We install &amp; set up</h3>
+          <p>We install MedPOS on your computer and load your medicines and starting stock with you.</p>
+        </div>
+        <div class="step-line" aria-hidden="true"></div>
+        <div class="step">
+          <span class="step-num">3</span>
+          <h3>Start billing</h3>
+          <p>Your staff start selling the same day, with support just a phone call away whenever you need it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section faq" id="faq">
+    <div class="container narrow">
+      <div class="section-head center">
+        <span class="kicker">Questions</span>
+        <h2>Things owners usually ask</h2>
+      </div>
+      <div class="accordion">
+        <details>
+          <summary>Do I need internet to use MedPOS?</summary>
+          <p>No. MedPOS is designed to work completely offline on your own computer. Internet is only needed if you want us to help you remotely — day-to-day billing never depends on it.</p>
+        </details>
+        <details>
+          <summary>Will my data be safe if my computer breaks?</summary>
+          <p>Yes. MedPOS makes an automatic backup of your data every day. You can also copy a backup to a USB drive at any time, so your records are never trapped in one place.</p>
+        </details>
+        <details>
+          <summary>I already use another software like Abuzar. Can I switch?</summary>
+          <p>Absolutely. Many owners move to MedPOS for a cleaner, more reliable system. During the demo we'll show you how your day-to-day work maps into MedPOS, and we help you get set up.</p>
+        </details>
+        <details>
+          <summary>Is it hard for my staff to learn?</summary>
+          <p>No. The screens are kept simple and consistent, with keyboard shortcuts for fast billing. Most counter staff are comfortable within a day.</p>
+        </details>
+        <details>
+          <summary>Does it handle customer credit (udhaar)?</summary>
+          <p>Yes. Every credit sale and payment is tracked per customer in a proper ledger, so you always know exactly who owes what.</p>
+        </details>
+        <details>
+          <summary>How much does it cost?</summary>
+          <p>Pricing depends on your pharmacy's needs. The best next step is a free demo — request one below and we'll walk you through everything, including pricing, with no obligation.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DEMO / CONVERSION ===== -->
+  <section class="section demo" id="demo">
+    <div class="container demo-grid">
+      <div class="demo-copy">
+        <span class="kicker light">Free demo</span>
+        <h2>See MedPOS running in your pharmacy.</h2>
+        <p>Leave your details and we'll call you to arrange a live demo — completely free, no obligation. Get a clear look at billing, stock, ledger and reports before you decide.</p>
+        <ul class="demo-points">
+          <li>A real walkthrough on a real pharmacy setup</li>
+          <li>Your questions answered, including pricing</li>
+          <li>Help getting installed if you want to go ahead</li>
+        </ul>
+        <p class="demo-alt">Prefer to talk now? Call or WhatsApp
+          <a href="#" data-phone-link class="demo-phone">your number</a>.
+        </p>
+      </div>
+
+      <div class="demo-form-wrap">
+        <form id="demoForm" class="demo-form" novalidate>
+          <!-- Web3Forms: replace the value below with your own access key. See README.md -->
+          <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+          <input type="hidden" name="subject" value="New MedPOS demo request" />
+          <input type="hidden" name="from_name" value="MedPOS Website" />
+          <!-- Honeypot spam trap (leave empty) -->
+          <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off" />
+
+          <h3 class="form-title">Request your free demo</h3>
+
+          <div class="field">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" placeholder="e.g. Ahmed Khan" required />
+          </div>
+          <div class="field">
+            <label for="pharmacy">Pharmacy name</label>
+            <input type="text" id="pharmacy" name="pharmacy" placeholder="e.g. Al-Shifa Medical Store" required />
+          </div>
+          <div class="field">
+            <label for="phone">Phone / WhatsApp number</label>
+            <input type="tel" id="phone" name="phone" placeholder="03xx-xxxxxxx" required />
+          </div>
+          <div class="field">
+            <label for="city">City</label>
+            <input type="text" id="city" name="city" placeholder="e.g. Lahore" />
+          </div>
+          <div class="field">
+            <label for="message">Anything you'd like us to know? <span class="opt">(optional)</span></label>
+            <textarea id="message" name="message" rows="3" placeholder="Current software, number of counters, etc."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-block" id="submitBtn">Request Free Demo</button>
+          <p class="form-note">We'll only use your details to contact you about MedPOS. No spam.</p>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <span class="brand-mark"><svg viewBox="0 0 32 32" width="26" height="26"><circle cx="16" cy="16" r="15" fill="#2563EB"/><path d="M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z" fill="#fff"/></svg></span>
+          <span class="brand-name">MedPOS</span>
+        </a>
+        <p>Offline pharmacy management software, made for pharmacies in Pakistan.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#why">Why MedPOS</a>
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+        <a href="#demo">Request Demo</a>
+      </div>
+      <div class="footer-contact">
+        <span class="footer-h">Get in touch</span>
+        <a href="#" data-phone-link>Call / WhatsApp</a>
+        <a href="#" data-email-link>Email us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span>© <span id="year"></span> MedPOS. All rights reserved.</span>
+        <a href="#demo">Request a free demo →</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
